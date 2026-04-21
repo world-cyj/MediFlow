@@ -1,0 +1,247 @@
+2026-04-19T09:51:40.315+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:51:40.315+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:51:40.315
+2026-04-19T09:51:40.315+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:51:40.315+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:51:40.359+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:51:40.359+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：401
+2026-04-19T09:51:40.360+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：44ms
+2026-04-19T09:51:40.360+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：否
+2026-04-19T09:51:55.448+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:51:55.448+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:51:55.448
+2026-04-19T09:51:55.448+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：POST /user/login
+2026-04-19T09:51:56.130+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:51:56.130+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:51:56.130+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：682ms
+2026-04-19T09:51:56.130+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:51:58.409+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:51:58.409+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:51:58.409
+2026-04-19T09:51:58.409+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:51:58.409+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:51:58.835+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:51:58.835+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:51:58.835+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：425ms
+2026-04-19T09:51:58.835+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:00.517+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:00.517+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:00.517
+2026-04-19T09:52:00.517+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:52:00.517+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:00.533+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:00.533+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:00.534+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：16ms
+2026-04-19T09:52:00.534+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:15.089+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:15.089+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:15.089
+2026-04-19T09:52:15.089+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /user/patient/list
+2026-04-19T09:52:15.089+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:15.519+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:15.519+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:15.519+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：430ms
+2026-04-19T09:52:15.519+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:16.631+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:16.631+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:16.631
+2026-04-19T09:52:16.631+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：POST /order/create
+2026-04-19T09:52:16.631+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:17.539+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:17.539+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:17.539+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：908ms
+2026-04-19T09:52:17.539+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:18.843+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:18.844+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:18.843
+2026-04-19T09:52:18.844+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:52:18.844+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:18.856+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:18.856+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:18.856+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：12ms
+2026-04-19T09:52:18.856+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:22.399+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:22.399+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:22.399
+2026-04-19T09:52:22.399+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:52:22.399+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:22.945+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:22.945+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:22.945+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：546ms
+2026-04-19T09:52:22.945+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:38.694+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:38.694+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:38.693
+2026-04-19T09:52:38.694+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：POST /pay
+2026-04-19T09:52:38.694+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:39.211+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:39.211+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:39.211+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：517ms
+2026-04-19T09:52:39.211+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:39.215+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:39.215+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:39.215
+2026-04-19T09:52:39.215+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:52:39.215+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:39.242+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:39.242+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:39.242+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：27ms
+2026-04-19T09:52:39.242+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:43.512+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:43.512+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:43.512
+2026-04-19T09:52:43.512+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /user/patient/list
+2026-04-19T09:52:43.512+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:43.524+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:43.524+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:43.524+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：12ms
+2026-04-19T09:52:43.524+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:48.979+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:48.979+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:48.979
+2026-04-19T09:52:48.979+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:52:48.979+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:49.000+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:49.000+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:49.000+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：21ms
+2026-04-19T09:52:49.000+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:49.733+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:49.733+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:49.733
+2026-04-19T09:52:49.733+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:52:49.733+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:49.748+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:49.748+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:49.748+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：15ms
+2026-04-19T09:52:49.748+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:50.999+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:50.999+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:50.999
+2026-04-19T09:52:50.999+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:52:50.999+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:51.010+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:51.010+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:51.010+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：11ms
+2026-04-19T09:52:51.010+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:52.369+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:52.369+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:52.369
+2026-04-19T09:52:52.369+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /user/patient/list
+2026-04-19T09:52:52.369+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:52.379+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:52.379+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:52.379+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：10ms
+2026-04-19T09:52:52.379+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:53.180+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:53.180+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:53.180
+2026-04-19T09:52:53.180+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:52:53.180+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:53.191+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:53.191+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:53.191+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：11ms
+2026-04-19T09:52:53.191+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:54.031+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:54.031+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:54.031
+2026-04-19T09:52:54.031+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /user/patient/list
+2026-04-19T09:52:54.031+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:54.050+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:54.050+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:54.050+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：19ms
+2026-04-19T09:52:54.050+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:52:56.463+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:52:56.463+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:52:56.463
+2026-04-19T09:52:56.463+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /user/patient/list
+2026-04-19T09:52:56.463+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:52:56.472+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:52:56.472+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:52:56.472+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：9ms
+2026-04-19T09:52:56.472+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:23.967+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:23.967+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:23.967
+2026-04-19T09:53:23.967+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:53:23.967+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:23.980+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:23.980+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:23.980+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：13ms
+2026-04-19T09:53:23.980+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:28.386+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:28.386+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:28.386
+2026-04-19T09:53:28.386+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:53:28.386+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:28.401+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:28.401+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:28.401+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：15ms
+2026-04-19T09:53:28.401+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:34.474+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:34.474+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:34.474
+2026-04-19T09:53:34.474+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:53:34.474+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:34.482+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:34.482+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:34.482+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：8ms
+2026-04-19T09:53:34.482+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:36.664+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:36.664+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:36.664
+2026-04-19T09:53:36.664+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:53:36.664+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:36.672+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:36.672+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:36.672+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：8ms
+2026-04-19T09:53:36.672+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:38.193+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:38.193+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:38.193
+2026-04-19T09:53:38.193+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:53:38.193+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:38.200+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:38.200+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:38.200+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：7ms
+2026-04-19T09:53:38.200+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:39.701+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:39.701+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:39.701
+2026-04-19T09:53:39.701+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:53:39.701+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:39.710+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:39.710+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:39.710+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：9ms
+2026-04-19T09:53:39.710+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:43.497+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:43.497+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:43.497
+2026-04-19T09:53:43.497+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:53:43.497+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:43.511+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:43.511+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:43.511+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：14ms
+2026-04-19T09:53:43.511+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:55.655+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:55.655+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:55.655
+2026-04-19T09:53:55.655+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:53:55.655+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:55.673+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:55.674+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:55.674+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：18ms
+2026-04-19T09:53:55.674+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:53:57.445+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:53:57.445+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:53:57.445
+2026-04-19T09:53:57.445+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /user/patient/list
+2026-04-19T09:53:57.445+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:53:57.457+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:53:57.457+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:53:57.457+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：12ms
+2026-04-19T09:53:57.457+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:54:04.930+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:54:04.930+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:54:04.930
+2026-04-19T09:54:04.931+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:54:04.931+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:54:04.944+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:54:04.944+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:54:04.944+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：13ms
+2026-04-19T09:54:04.944+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:54:05.604+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:54:05.605+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:54:05.604
+2026-04-19T09:54:05.605+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /user/patient/list
+2026-04-19T09:54:05.605+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:54:05.611+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:54:05.611+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:54:05.611+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：6ms
+2026-04-19T09:54:05.611+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:54:06.502+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:54:06.502+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:54:06.502
+2026-04-19T09:54:06.502+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /doctor/schedule/detail
+2026-04-19T09:54:06.502+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:54:06.514+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:54:06.514+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:54:06.514+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：12ms
+2026-04-19T09:54:06.514+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
+2026-04-19T09:54:06.794+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求开始 ==========
+2026-04-19T09:54:06.794+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 时间：2026-04-19 09:54:06.794
+2026-04-19T09:54:06.794+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 路径：GET /order/list
+2026-04-19T09:54:06.794+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 用户 ID: 13786426642
+2026-04-19T09:54:06.803+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : ========== 网关请求结束 ==========
+2026-04-19T09:54:06.803+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 状态码：200
+2026-04-19T09:54:06.803+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 耗时：9ms
+2026-04-19T09:54:06.803+08:00  INFO 30908 --- [gateway-service] [reactor-http-nio-2] com.cly.gateway.filter.GlobalLogFilter   : 成功：是
